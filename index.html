@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>color changer</title>
+    <style>
+       body{
+         text-align:center;
+         margin-top:150px;
+         font-family:Arial;
+         transition:0.5s;
+       }
+       h1{
+         color:darkblue;
+       }
+       button{
+         padding:10px 20px;
+         font-size:20px;
+         font-weight:bold;
+         cursor:pointer;
+       }
+      
+      
+    </style>
+    
+  </head>
+  <body>
+      <h1>Color Changer</h1>
+      <button onclick="changecolor();">Change Color</button>
+      <script>
+        function changecolor() {
+          let colors=["red","blue","orange","green","yellow","pink",];
+          console.log(colors);
+          let random=Math.floor(Math.random()*colors.length) 
+          document.body.style.backgroundColor=colors[random]
+          
+        }
+      </script>
+  </body>
+</html>
